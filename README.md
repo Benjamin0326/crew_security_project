@@ -24,7 +24,7 @@ uv pip install gitpython 을 추가로 설치하면 됩니다.
 ### 2. 실행
 
 ```bash
-bash run.sh
+./run.sh
 ```
 
 * 실행하면 main.py의 input에 적혀있는 **GitHub URL**을 토대로 실행됩니다.
