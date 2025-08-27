@@ -133,7 +133,7 @@ This report details a risk assessment of vulnerabilities identified within the `
 * [CrewAI](https://github.com/joaomdmoura/crewAI)
 * Python 3.10+
 * GitPython
-* Ollama + LLM API (Gemma3 4B -> gemma3:4b>)
+* Ollama + LLM API (Gemma3 4B -> gemma3:4b)
 
 ---
 
