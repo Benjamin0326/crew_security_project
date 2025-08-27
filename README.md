@@ -1,7 +1,8 @@
 # 🛡️ crew_security_project
 
 **crew_security_project**는 GitHub 리포지토리를 자동으로 클론한 뒤, AI 기반 정적 분석을 통해 보안 취약점을 탐지하고, 마크다운 형식의 보고서를 자동 생성하는 프로젝트입니다.  
-[**CrewAI**](https://docs.crewai.com) 프레임워크를 기반으로 각 전문 역할의 에이전트들이 협업하여 완전한 보안 분석 파이프라인을 구성합니다.
+<a href="https://docs.crewai.com" target="_blank" rel="noopener noreferrer">CrewAI</a>
+ 프레임워크를 기반으로 각 전문 역할의 에이전트들이 협업하여 완전한 보안 분석 파이프라인을 구성합니다.
 
 ---
 
@@ -17,7 +18,7 @@
 ## 설치 및 실행
 
 ### 1. 가상환경 생성 및 패키지 설치 (uv 권장)
-설치는 [CrewAI Install](https://docs.crewai.com/en/installation) 를 참조하여 설치 후
+설치는 <a href="https://docs.crewai.com/en/installation" target="_blank" rel="noopener noreferrer">CrewAI Install</a> 를 참조하여 설치 후
 uv pip install gitpython 을 추가로 설치하면 됩니다.
 
 ### 2. 실행
@@ -90,7 +91,7 @@ crew_security_project/
             └── custom_tool.py # GitHubRepoDownloader 툴 정의
 ```
 
-## 📄 예시 리포트 (Markdown)
+## 예시 리포트 (Markdown)
 
 ```markdown
 # Vulnerability Risk Assessment: Broken-Vulnerable-Code-Snippets Repository
