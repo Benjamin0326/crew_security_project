@@ -1,0 +1,72 @@
+#research_task:
+#  description: >
+#    Conduct a thorough research about {topic}
+#    Make sure you find any interesting and relevant information given
+#    the current year is {current_year}.
+#  expected_output: >
+#    A list with 10 bullet points of the most relevant information about {topic}
+#  agent: researcher
+
+#reporting_task:
+#  description: >
+#    Review the context you got and expand each topic into a full section for a report.
+#    Make sure the report is detailed and contains any and all relevant information.
+#  expected_output: >
+#    A fully fledged report with the main topics, each with a full section of information.
+#    Formatted as markdown without '```'
+#  agent: reporting_analyst
+
+code_fetching_task:
+  description: >
+    Use the GitHub Repository Downloader tool to download the following repository:
+    {github_url}
+
+    Make sure it is cloned into a local folder for further analysis.
+  expected_output: >
+    The repository should be available in the './fetched_repo' folder.
+  agent: code_fetcher
+
+#  description: >
+#    Clone or download the given GitHub repository to make its codebase available for scanning.
+#    Ensure the directory structure is preserved and accessible for further analysis.
+#  expected_output: >
+#    A fully accessible codebase on the local system with correct file paths and directory structure.
+#  agent: code_fetcher
+
+#code_fetching_task:
+#  description: >
+#    Instead of fetching an actual GitHub repository, create a fake source code file
+#    that contains sample security vulnerabilities for testing purposes.
+#    The code should be representative of real-world issues (e.g., hardcoded credentials,
+#    insecure function usage like eval or system, SQL injection, etc.).
+#    
+#  expected_output: >
+#    A single code file (e.g., vulnerable_app.py) saved locally that includes
+#    various security vulnerabilities for downstream agents to analyze.
+#  agent: code_fetcher
+
+
+code_scanning_task:
+  description: >
+    Perform a static code analysis to identify potential security vulnerabilities.
+    Use both known patterns (e.g., insecure functions, hardcoded secrets) and LLM-based reasoning.
+  expected_output: >
+    A detailed list of discovered security issues including file names, line numbers, issue types, and code snippets.
+  agent: code_scanner
+
+vulnerability_summarizing_task:
+  description: >
+    Categorize the discovered security vulnerabilities based on severity, exploitability, and potential impact.
+    Prioritize findings using CVSS-like criteria or other risk evaluation schemes.
+  expected_output: >
+    A list of vulnerabilities with summaries, ranked by risk level, including reasoning for each ranking.
+  agent: vuln_summarizer
+
+reporting_task:
+  description: >
+    Compile all vulnerability findings and assessments into a professional Markdown report.
+    The report should include a summary section, followed by detailed sections for each vulnerability.
+  expected_output: >
+    A well-formatted Markdown report, suitable for sharing with developers or security teams.
+  agent: reporter
+  output_file: "./reports/final_report.md"
